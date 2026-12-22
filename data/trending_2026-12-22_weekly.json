@@ -1,0 +1,141 @@
+{
+  "schema": "github-trending-snapshot/1",
+  "collected_at": "2026-12-22T07:11:08+00:00",
+  "collected_on": "2026-12-22",
+  "source": "https://github.com/trending?since=weekly",
+  "since": "weekly",
+  "period_label": "this week",
+  "rows": 13,
+  "repos": [
+    {
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+      "language": "Rust",
+      "stars_gained": 11237,
+      "total_stars": 31705,
+      "forks": 1059,
+      "rank": 1
+    },
+    {
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "language": "TypeScript",
+      "stars_gained": 9060,
+      "total_stars": 23934,
+      "forks": 2344,
+      "rank": 2
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 8514,
+      "total_stars": 22093,
+      "forks": 3724,
+      "rank": 3
+    },
+    {
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "language": "Shell",
+      "stars_gained": 7815,
+      "total_stars": 354892,
+      "forks": 30046,
+      "rank": 4
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_gained": 6203,
+      "total_stars": 9439,
+      "forks": 595,
+      "rank": 5
+    },
+    {
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+      "language": "HTML",
+      "stars_gained": 4857,
+      "total_stars": 74924,
+      "forks": 7250,
+      "rank": 6
+    },
+    {
+      "repo": "magnitudedev/magnitude",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "language": "Rust",
+      "stars_gained": 4335,
+      "total_stars": 24003,
+      "forks": 2010,
+      "rank": 7
+    },
+    {
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "description": "OpenAI Plugins",
+      "language": "JavaScript",
+      "stars_gained": 3891,
+      "total_stars": 12669,
+      "forks": 1485,
+      "rank": 8
+    },
+    {
+      "repo": "NousResearch/hermes-agent",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "description": "The agent that grows with you",
+      "language": "Python",
+      "stars_gained": 3412,
+      "total_stars": 275310,
+      "forks": 62979,
+      "rank": 9
+    },
+    {
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "language": "Rust",
+      "stars_gained": 3261,
+      "total_stars": 15633,
+      "forks": 2626,
+      "rank": 10
+    },
+    {
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "language": "Python",
+      "stars_gained": 2247,
+      "total_stars": 7655,
+      "forks": 762,
+      "rank": 11
+    },
+    {
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "language": "Rust",
+      "stars_gained": 2079,
+      "total_stars": 12784,
+      "forks": 983,
+      "rank": 12
+    },
+    {
+      "repo": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+      "language": "C++",
+      "stars_gained": 830,
+      "total_stars": 11802,
+      "forks": 1273,
+      "rank": 13
+    }
+  ]
+}
