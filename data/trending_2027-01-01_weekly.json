@@ -1,0 +1,151 @@
+{
+  "schema": "github-trending-snapshot/1",
+  "collected_at": "2027-01-01T07:46:45+00:00",
+  "collected_on": "2027-01-01",
+  "source": "https://github.com/trending?since=weekly",
+  "since": "weekly",
+  "period_label": "this week",
+  "rows": 14,
+  "repos": [
+    {
+      "repo": "ccch1mneyyy/dsh-Go",
+      "url": "https://github.com/ccch1mneyyy/dsh-Go",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "language": "Dart",
+      "stars_gained": 13294,
+      "total_stars": 87779,
+      "forks": 3616,
+      "rank": 1
+    },
+    {
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "language": "Python",
+      "stars_gained": 9499,
+      "total_stars": 33383,
+      "forks": 5907,
+      "rank": 2
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "language": "Python",
+      "stars_gained": 8531,
+      "total_stars": 16213,
+      "forks": 1315,
+      "rank": 3
+    },
+    {
+      "repo": "Panniantong/Agent-Reach",
+      "url": "https://github.com/Panniantong/Agent-Reach",
+      "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+      "language": "Python",
+      "stars_gained": 8475,
+      "total_stars": 131878,
+      "forks": 11838,
+      "rank": 4
+    },
+    {
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "language": "Python",
+      "stars_gained": 8402,
+      "total_stars": 25058,
+      "forks": 3210,
+      "rank": 5
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "language": "Python",
+      "stars_gained": 8164,
+      "total_stars": 177521,
+      "forks": 18322,
+      "rank": 6
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+      "language": "Python",
+      "stars_gained": 7424,
+      "total_stars": 17584,
+      "forks": 1626,
+      "rank": 7
+    },
+    {
+      "repo": "opendatalab/MinerU",
+      "url": "https://github.com/opendatalab/MinerU",
+      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+      "language": "Python",
+      "stars_gained": 4706,
+      "total_stars": 90783,
+      "forks": 7286,
+      "rank": 8
+    },
+    {
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "language": "TypeScript",
+      "stars_gained": 4689,
+      "total_stars": 17066,
+      "forks": 1106,
+      "rank": 9
+    },
+    {
+      "repo": "sergebulaev/linkedin-skills",
+      "url": "https://github.com/sergebulaev/linkedin-skills",
+      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+      "language": "Python",
+      "stars_gained": 2947,
+      "total_stars": 9832,
+      "forks": 1243,
+      "rank": 10
+    },
+    {
+      "repo": "anhao/ai-pose-gallery-zh",
+      "url": "https://github.com/anhao/ai-pose-gallery-zh",
+      "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+      "language": "TypeScript",
+      "stars_gained": 2643,
+      "total_stars": 13815,
+      "forks": 3458,
+      "rank": 11
+    },
+    {
+      "repo": "shinyobjectz/raea",
+      "url": "https://github.com/shinyobjectz/raea",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "language": "TypeScript",
+      "stars_gained": 2488,
+      "total_stars": 9885,
+      "forks": 704,
+      "rank": 12
+    },
+    {
+      "repo": "google/or-tools",
+      "url": "https://github.com/google/or-tools",
+      "description": "Google's Operations Research tools:",
+      "language": "C++",
+      "stars_gained": 2299,
+      "total_stars": 17062,
+      "forks": 2823,
+      "rank": 13
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "url": "https://github.com/Gamer92000/echo-dot-assist",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "language": "C",
+      "stars_gained": 1532,
+      "total_stars": 4856,
+      "forks": 431,
+      "rank": 14
+    }
+  ]
+}
